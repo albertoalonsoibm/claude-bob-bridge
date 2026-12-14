@@ -1,3 +1,5 @@
+> **Este repo está archivado.** El bridge vive ahora en [claude-bob-harness](https://github.com/albertoalonsoibm/claude-bob-harness), en la carpeta `bridge/`, junto al router y la skill sin código. Usa la versión `v0.2.0` o posterior de ese repo. La etiqueta `v0.1.0` de aquí se conserva solo como referencia.
+
 # Claude → IBM Bob: adaptador local v0.1
 
 > **Proyecto experimental, no es un producto oficial de IBM.** Ejecuta Bob Shell y comandos con tus permisos y maneja tu API key de Bob. Revisa el código antes de instalarlo y usa siempre una versión etiquetada.
